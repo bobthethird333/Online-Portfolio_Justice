@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <!-- ========================================
+         01. DOCUMENT SETTINGS
+    ========================================= -->
+
+    <meta charset="utf-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <title>
+        Innovative Design — Creative Coding Portfolio
+    </title>
+
+    <!-- External CSS stylesheet -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <!-- ========================================
+         02. HEADER & NAVIGATION
+    ========================================= -->
+
+    <header>
+
+        <!-- Brand identity -->
+
+        <a class="brand" href="#home">
+
+            JD
+
+            <span>
+                / INNOVATIVE DESIGN
+            </span>
+
+        </a>
+
+
+        <!-- Main navigation -->
+
+        <nav>
+
+            <a href="#home">
+                Home
+            </a>
+
+            <a href="#work">
+                Projects
+            </a>
+
+            <a href="#about">
+                About
+            </a>
+
+        </nav>
+
+
+        <!-- GitHub profile -->
+
+        <a
+            class="pill"
+            href="https://github.com/bobthethird333"
+            target="_blank"
+            rel="noopener"
+        >
+            GitHub ↗
+        </a>
+
+    </header>
+
+
+    <!-- ========================================
+         03. MAIN WEBSITE CONTENT
+    ========================================= -->
+
+    <main>
+
+        <!-- ========================================
+             04. CINEMATIC HERO SECTION
+        ========================================= -->
+
+        <section id="home" class="hero">
+
+            <!-- Dynamic cinematic background -->
+
+            <div class="scene" id="scene"></div>
+
+            <!-- Background shading -->
+
+            <div class="shade"></div>
+
+
+            <!-- Main homepage text -->
+
+            <div class="hero-copy">
+
+                <p class="eyebrow" id="kicker">
+
+                    INDEPENDENT CREATIVE DEVELOPMENT
+
+                </p>
+
+
+                <!-- Main headline -->
+
+                <h1 id="headline">
+
+                    Innovative <em>Design.</em>
+
+                </h1>
+
+
+                <!-- Dynamic project description -->
+
+                <p id="description">
+
+                    A journey through code, imagination
+                    and interactive experiences.
+
+                </p>
+
+
+                <!-- Hero action buttons -->
+
+                <div class="actions">
+
+                    <button id="explore">
+
+                        Explore projects ↘
+
+                    </button>
+
+                    <a
+                        id="launch"
+                        class="pill"
+                        hidden
+                        target="_blank"
+                        rel="noopener"
+                    >
+
+                        Open live project ↗
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ========================================
+                 05. INTERACTIVE PROJECT CAROUSEL
+            ========================================= -->
+
+            <div class="rail">
+
+                <!-- Carousel navigation controls -->
+
+                <div class="rail-top">
+
+                    <!-- Current slide counter -->
+
+                    <span id="count">
+
+                        01 / 13
+
+                    </span>
+
+
+                    <!-- Slideshow controls -->
+
+                    <div>
+
+                        <button
+                            id="prev"
+                            aria-label="Previous slide"
+                        >
+
+                            ←
+
+                        </button>
+
+
+                        <button
+                            id="next"
+                            aria-label="Next slide"
+                        >
+
+                            →
+
+                        </button>
+
+
+                        <button
+                            id="play"
+                            aria-label="Play slideshow"
+                        >
+
+                            ▷
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Dynamically generated project cards -->
+
+                <div id="cards" class="cards"></div>
+
+
+                <!-- Slideshow progress indicator -->
+
+                <div class="progress">
+
+                    <i id="progress"></i>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             06. SELECTED PROJECT COLLECTION
+        ========================================= -->
+
+        <section id="work" class="work">
+
+            <!-- Section label -->
+
+            <p class="eyebrow">
+
+                THE COLLECTION / 01—12
+
+            </p>
+
+
+            <!-- Section heading -->
+
+            <h2>
+
+                Selected <em>work.</em>
+
+            </h2>
+
+
+            <!-- Collection description -->
+
+            <p>
+
+                Explore a collection of interactive web
+                experiments, games and digital experiences.
+
+            </p>
+
+
+            <!-- Dynamic project category filters -->
+
+            <div id="filters" class="filters"></div>
+
+
+            <!-- Dynamic editorial project gallery -->
+
+            <div id="grid" class="grid"></div>
+
+        </section>
+
+
+        <!-- ========================================
+             07. ABOUT SECTION
+        ========================================= -->
+
+        <section id="about" class="about">
+
+            <!-- Section label -->
+
+            <p class="eyebrow">
+
+                THE IDEA BEHIND THE WORK
+
+            </p>
+
+
+            <!-- About heading -->
+
+            <h2>
+
+                Curiosity meets <em>code.</em>
+
+            </h2>
+
+
+            <!-- Portfolio description -->
+
+            <p>
+
+                Innovative Design is a collection of creative
+                coding projects exploring how digital interfaces
+                can be engaging, intuitive and playful.
+
+            </p>
+
+
+            <!-- GitHub profile link -->
+
+            <a
+                class="pill"
+                href="https://github.com/bobthethird333"
+            >
+
+                Explore my GitHub ↗
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================================
+         08. WEBSITE FOOTER
+    ========================================= -->
+
+    <footer>
+
+        JD / INNOVATIVE DESIGN
+
+        <a href="#home">
+
+            Back to top ↑
+
+        </a>
+
+    </footer>
+
+
+    <!-- ========================================
+         09. LIVE PROJECT PREVIEW WINDOW
+    ========================================= -->
+
+    <dialog id="detail">
+
+        <!-- Close preview button -->
+
+        <button
+            id="close"
+            aria-label="Close preview"
+        >
+
+            ×
+
+        </button>
+
+
+        <!-- Dynamically loaded project preview -->
+
+        <div id="detailbody"></div>
+
+    </dialog>
+
+
+    <!-- ========================================
+         10. EXTERNAL JAVASCRIPT
+    ========================================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
